@@ -1,0 +1,36 @@
+@import url("https://cdn.tailwindcss.com");
+@import url("https://cdn.tailwindcss.com");
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css");
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500&display=swap");
+
+/* Estilos personalizados */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Animaciones */
+.transition {
+  transition: all 0.3s ease;
+}
+
+/* Efecto hover para items del menú */
+.bg-white:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav {
+    display: none;
+  }
+
+  .mobile-menu-button {
+    display: block;
+  }
+
+  .hero {
+    height: 50vh;
+  }
+}
